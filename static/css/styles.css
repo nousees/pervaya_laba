@@ -1,0 +1,180 @@
+/* Main styles for oil refinery theme */
+:root {
+    --primary-color: #2e7d32;  /* Dark green */
+    --secondary-color: #4caf50;  /* Medium green */
+    --accent-color: #8bc34a;  /* Light green */
+    --background-color: #e8f5e9;  /* Very light green */
+    --text-color: #1b5e20;  /* Dark green text */
+    --border-color: #a5d6a7;  /* Light green border */
+    --hover-color: #388e3c;  /* Hover state green */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+#left-column {
+    flex: 0 0 70%;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    overflow-y: auto;
+}
+
+#right-column {
+    flex: 1;
+    padding: 20px;
+    background-color: var(--background-color);
+    overflow-y: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+h1 {
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+button, .btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: var(--hover-color);
+}
+
+#bottom-button {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Graph containers */
+.graph-container {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(200, 230, 201, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    #left-column, #right-column {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--secondary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--hover-color);
+}
+
+.list-group-item {
+    display: flex; /* Используем Flexbox */
+    justify-content: space-between; /* Разделяем элементы по краям */
+    align-items: center; /* Центрируем по вертикали */
+}
+
+ul {
+ padding:5px;
+}
+li {
+ border-top:1px solid #bbb;
+ padding:0 2px 0 4px;
+}
+li:first-child {
+ border:none;
+}
